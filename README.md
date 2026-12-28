@@ -11,24 +11,23 @@ Official [Homebrew](https://brew.sh) tap for native macOS apps by **amboorg**.
 
 ## Install
 
-Install **Seek** in a single command:
+Install **Seek** in a single command (plus clearing quarantine until Apple Notarization is active):
 
 ```bash
-brew install --cask --no-quarantine amboorg/tap/seek
+brew install --cask amboorg/tap/seek
+xattr -dr com.apple.quarantine /Applications/Seek.app
 ```
 
 Or add the tap first:
 
 ```bash
 brew tap amboorg/tap
-brew install --cask --no-quarantine seek
+brew install --cask seek
+xattr -dr com.apple.quarantine /Applications/Seek.app
 ```
 
 > [!NOTE]
-> Builds are currently ad-hoc signed (not yet Apple Notarized). If you installed without `--no-quarantine` and macOS shows a Gatekeeper warning on first launch, run:
-> ```bash
-> xattr -dr com.apple.quarantine /Applications/Seek.app
-> ```
+> Builds are currently ad-hoc signed (not yet Apple Notarized). Homebrew 5.0+ removed the `--no-quarantine` flag, so run `xattr -dr com.apple.quarantine /Applications/Seek.app` after installing (on Homebrew < 5.0 you can pass `--no-quarantine`).
 
 ## Update
 

@@ -27,9 +27,8 @@ cask "seek" do
 
   caveats <<~EOS
     Seek is currently ad-hoc signed (not yet Apple Notarized).
-    To skip the Gatekeeper quarantine prompt on first launch, install with:
-      brew install --cask --no-quarantine amboorg/tap/seek
-    Or clear quarantine after installation:
+    Before first launch, clear the macOS quarantine attribute:
       xattr -dr com.apple.quarantine /Applications/Seek.app
+    (On Homebrew < 5.0 you can also install with --no-quarantine.)
   EOS
 end
