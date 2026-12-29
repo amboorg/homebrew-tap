@@ -1,6 +1,6 @@
 cask "tagcraft" do
-  version "1.1.0"
-  sha256 "22aae6d3850fb8f6716512947807ad726c06c1b7fd8abe6a201f0363ce314e24"
+  version "1.1.1"
+  sha256 "002636492d5185ef55d58058edb4d0f4086a7235436123b1c88ccf94694ff032"
 
   url "https://github.com/amboorg/TagCraft/releases/download/v#{version}/TagCraft-#{version}-macOS.zip"
   name "TagCraft"
@@ -12,7 +12,7 @@ cask "tagcraft" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "TagCraft.app"
 
