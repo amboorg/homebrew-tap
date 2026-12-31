@@ -1,6 +1,6 @@
 cask "tagcraft" do
-  version "1.4.2"
-  sha256 "f85540344fb9b10e1d0fe3b948da282a47ac8e7f0d1cddd9e28dcca47cbfc968"
+  version "1.4.3"
+  sha256 "4709b0a40ce1105f3bd01c9b7270ab73743ff5a00285f784b44dbcc6e24f2795"
 
   url "https://github.com/amboorg/TagCraft/releases/download/v#{version}/TagCraft-#{version}-macOS.zip"
   name "TagCraft"
