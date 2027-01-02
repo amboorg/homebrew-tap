@@ -1,6 +1,6 @@
 cask "seek" do
-  version "1.1.11"
-  sha256 "1ca1ecf561aa201ffe2a93f6086991ef60d36f1b8284a3a86503f87b0f7a0879"
+  version "1.2.0"
+  sha256 "b98cb236cd32509a503e6d5c2010b871713708cfb3bfed15964c7b3ede14c3b0"
 
   url "https://github.com/amboorg/seek-macos/releases/download/v#{version}/Seek-#{version}-universal.zip"
   name "Seek"
